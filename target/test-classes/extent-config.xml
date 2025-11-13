@@ -1,0 +1,8 @@
+<extentreports>
+	<configuration>
+		<reportName>AES Automation Report</reportName>
+		<documentTitle>Test Results</documentTitle>
+		<theme>dark</theme>
+		<encoding>UTF-8</encoding>
+	</configuration>
+</extentreports>

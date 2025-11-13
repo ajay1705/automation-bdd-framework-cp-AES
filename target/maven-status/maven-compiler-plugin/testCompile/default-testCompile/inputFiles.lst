@@ -1,0 +1,8 @@
+C:\workspace\NextGen\src\test\java\com\cpt\sbanextgen\BaseTest.java
+C:\workspace\NextGen\src\test\java\com\cpt\sbanextgen\CommonMethods.java
+C:\workspace\NextGen\src\test\java\com\cpt\sbanextgen\ExcelReader.java
+C:\workspace\NextGen\src\test\java\com\cpt\sbanextgen\Pages\AddNewMarketDataPage.java
+C:\workspace\NextGen\src\test\java\com\cpt\sbanextgen\Pages\NewAssetCRUDLocators.java
+C:\workspace\NextGen\src\test\java\com\cpt\sbanextgen\StepDefinition\AddNewMarketDataStep.java
+C:\workspace\NextGen\src\test\java\com\cpt\sbanextgen\StepDefinition\NewAssetCRUDStep.java
+C:\workspace\NextGen\src\test\java\com\org\TestRunner\RunnerClass.java
